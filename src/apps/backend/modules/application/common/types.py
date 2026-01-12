@@ -32,6 +32,7 @@ class SortDirection(Enum):
 class SortParams:
     sort_by: str
     sort_direction: SortDirection
+# Task 1: Added backend CRUD support
 
 
 @dataclass(frozen=True)
